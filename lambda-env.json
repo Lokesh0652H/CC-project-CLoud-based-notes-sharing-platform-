@@ -1,0 +1,6 @@
+{
+  "Variables": {
+    "TABLE_NAME": "nexuscloud-notes",
+    "UPLOAD_BUCKET_NAME": "nexuscloud-uploads-025223626212"
+  }
+}

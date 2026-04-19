@@ -1,0 +1,14 @@
+[
+  {
+    "OutputKey": "UserPoolClientId",
+    "OutputValue": "opr2o9kj0q80us99q5c24u4b9"
+  },
+  {
+    "OutputKey": "UserPoolId",
+    "OutputValue": "us-east-1_v6M5FOrtI"
+  },
+  {
+    "OutputKey": "S3BucketName",
+    "OutputValue": "nexuscloud-notes-2529285"
+  }
+]
